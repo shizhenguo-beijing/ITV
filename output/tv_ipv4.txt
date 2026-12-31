@@ -1,4 +1,4 @@
-# Generated: 2026-12-31T03:10:01.585580
+# Generated: 2026-12-31T07:42:02.474705
 
 📺央视频道,#genre#
 CCTV-1,http://218.104.239.114:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
