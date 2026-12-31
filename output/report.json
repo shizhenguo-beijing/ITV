@@ -1,86 +1,86 @@
 {
- "generated_at": "2026-12-31 06:53:28",
+ "generated_at": "2026-12-31 12:43:23",
  "stages": [
   {
    "stage": "采集",
-   "t": "06:53:28",
+   "t": "12:43:23",
    "subscribe_sources": 19,
    "raw_rows": 19,
    "channels": 14054
   },
   {
    "stage": "预过滤",
-   "t": "06:53:28",
+   "t": "12:43:23",
    "extra_candidates": 84,
    "before": 14138,
    "after": 13354
   },
   {
    "stage": "测速",
-   "t": "07:37:10",
+   "t": "13:27:50",
    "unique_urls": 12989,
-   "ok": 343,
-   "fail": 12647,
+   "ok": 393,
+   "fail": 12597,
    "unaccounted": 0,
    "frozen_skipped": 0,
    "retest": 583,
    "channels_in": 13481,
-   "channels_out": 351,
-   "proxy_rescued": 1,
+   "channels_out": 394,
+   "proxy_rescued": 6,
    "force_direct": true
   },
   {
    "stage": "ffmpeg",
-   "t": "07:38:03",
-   "before": 351,
-   "after": 342
+   "t": "13:29:11",
+   "before": 394,
+   "after": 390
   },
   {
    "stage": "流畅度闸门",
-   "t": "07:40:12",
-   "candidates_probed": 341,
-   "candidates_passed": 291,
+   "t": "13:30:37",
+   "candidates_probed": 387,
+   "candidates_passed": 364,
    "fallback": 0,
-   "channels_total": 285,
-   "channels_covered": 246,
-   "median_kbps": 2018
+   "channels_total": 317,
+   "channels_covered": 296,
+   "median_kbps": 1178
   },
   {
    "stage": "合并",
-   "t": "07:40:12",
-   "channels": 243
+   "t": "13:30:37",
+   "channels": 294
   },
   {
    "stage": "黑名单",
-   "t": "07:40:12",
-   "before": 243,
-   "after": 107
+   "t": "13:30:37",
+   "before": 294,
+   "after": 161
   },
   {
    "stage": "沿用上一轮",
-   "t": "07:40:12",
-   "before": 107,
-   "after": 448
+   "t": "13:30:37",
+   "before": 161,
+   "after": 481
   },
   {
    "stage": "历史种子",
-   "t": "07:40:12",
-   "added": 458,
-   "channels": 906
+   "t": "13:30:37",
+   "added": 453,
+   "channels": 934
   },
   {
    "stage": "内网/组播过滤",
-   "t": "07:40:12",
-   "before": 862,
-   "after": 849
+   "t": "13:30:37",
+   "before": 890,
+   "after": 878
   },
   {
    "stage": "源分级分流",
-   "t": "07:41:49",
-   "main": 795,
+   "t": "13:33:23",
+   "main": 825,
    "maybe": 0,
-   "weak_backup_removed": 5,
-   "recent": 687
+   "weak_backup_removed": 4,
+   "recent": 676
   }
  ],
  "counters": {
@@ -90,11 +90,11 @@
   "frozen_total": 0,
   "probe_pool": 12989,
   "recent_urls": 583,
-  "main_channels": 795,
+  "main_channels": 825,
   "maybe_channels": 0,
-  "recent_channels": 687,
+  "recent_channels": 676,
   "whitelist_channels": 51,
-  "updated": "2026-12-31 07:42:02",
+  "updated": "2026-12-31 13:33:38",
   "channels": 51,
   "entries": 92,
   "cctv": 18,
@@ -118,44 +118,44 @@
  },
  "notes": [],
  "probe_reasons": {
-  "exc_probe": 2491,
-  "http_403": 428,
-  "http_404": 284,
-  "http_502": 33,
-  "seg_small": 1754,
-  "hls_segment": 537,
+  "ctype_text/html": 929,
+  "not_stream": 2381,
+  "exc_probe": 2536,
+  "ctype_application/json": 571,
+  "seg_small": 1752,
+  "hls_segment": 520,
+  "invalid_content": 195,
+  "http_403": 437,
+  "seg_no_data": 991,
+  "empty_body": 650,
+  "ctype_audio/mpeg": 9,
+  "http_660": 37,
   "http_400": 10,
-  "seg_no_data": 1092,
-  "http_504": 1,
-  "ctype_text/html": 880,
-  "invalid_content": 202,
-  "seg_slow": 144,
-  "http_302": 25,
-  "skip_dead_host": 937,
-  "empty_body": 642,
-  "http_660": 40,
-  "not_stream": 2394,
-  "ctype_application/json": 545,
-  "http_503": 45,
-  "seg_no_ref": 11,
-  "http_429": 58,
-  "http_500": 31,
+  "skip_dead_host": 785,
+  "http_500": 43,
   "http_406": 18,
-  "ctype_application/x-shockw": 10,
-  "ctype_audio/mpeg": 7,
+  "http_404": 307,
+  "http_410": 15,
+  "seg_slow": 174,
+  "http_302": 30,
+  "http_502": 35,
   "http_523": 5,
   "http_409": 1,
-  "http_520": 1,
+  "ctype_image/bmp": 1,
+  "http_503": 61,
+  "http_429": 62,
   "http_458": 1,
-  "http_567": 6,
-  "http_410": 4,
+  "ctype_application/x-shockw": 10,
+  "seg_no_ref": 13,
+  "http_520": 1,
   "http_405": 1,
   "http_418": 6,
   "http_304": 2,
-  "ctype_image/bmp": 1
+  "http_504": 1,
+  "http_567": 6,
+  "seg_bad_td": 1
  },
  "provenance": {
-  "fresh": 4,
-  "live": 2
+  "live": 19
  }
 }
